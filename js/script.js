@@ -40,8 +40,7 @@ btnAdd.addEventListener("click", function () {
 });
 
 input.addEventListener("keyup",function(event){
-    console.log("دکمه کیبورد را زده اید",event);
-    if(event.key==="Enter"){
+        if(event.key==="Enter"){
         addTask(input.value);
         input.value="";
     }
